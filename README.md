@@ -3,7 +3,6 @@
 An automated **L1 IT Service Desk & MIS Reporting Workbook** built in Microsoft Excel to log multi-channel support tickets, calculate Turnaround Time (TAT), track Service Level Agreement (SLA) compliance, and monitor First Contact Resolution (FCR) performance.
 
 ![MIS Scorecard Preview](dashboard_preview.png)
-*(Replace `dashboard_preview.png` with the filename of your uploaded dashboard screenshot)*
 
 ---
 
